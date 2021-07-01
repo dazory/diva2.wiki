@@ -1,13 +1,13 @@
 
 ## Prerequisite
 
-1. SocketCAN : CAN 센서 데이터를 처리하기 위한 라이브러리
-2. DBC파일 : raw CAN bus data를 physical value로 디코딩하기 위한 정보
+1. `SocketCAN` : CAN 센서 데이터를 처리하기 위한 라이브러리
+2. `DBC파일` : raw CAN bus data를 physical value로 디코딩하기 위한 정보
 
 <br>
 
 ## SocketCAN 사용법
-[Example C SocketCAN Code](https://www.beyondlogic.org/example-c-socketcan-code/)를 참고하여 코드를 작성할 수 있다. 해당 링크를 통해 <소켓에 연결하는 방법>, <CAN frame의 구조>, <Reading&Storing> 방법을 참고할 수 있다. 만일 CAN sensor없이 테스트를 하고싶다면 <virtual CAN>을 사용하면 된다. 해당 내용 역시 위 링크에서 참고할 수 있다.
+[Example C SocketCAN Code](https://www.beyondlogic.org/example-c-socketcan-code/)를 참고하여 코드를 작성할 수 있다. 해당 링크를 통해 `소켓에 연결하는 방법`, `CAN frame의 구조`, `Reading&Storing` 방법을 참고할 수 있다. 만일 CAN sensor없이 테스트를 하고싶다면 `virtual CAN`을 사용하면 된다. 해당 내용 역시 위 링크에서 참고할 수 있다.
 
 [craigpeacock/CAN-Examples](https://github.com/craigpeacock/CAN-Examples)은 간단한 CAN data를 주고받는 프로그램 코드를 포함한다.
 
@@ -19,6 +19,8 @@
 먼저 DBC파일을 파싱하여 읽을 수 있는 text형태로 바꿔주는 과정이 필요하다. [downtimes/can-dbcparser](https://github.com/downtimes/can-dbcparser)을 설치하여 DBC파일을 text형태로 바꿀 수 있다.
 
 해당 코드를 수정하여 분석하기 쉽게 만든 코드를 [diva2/test/can_dbcparser](https://github.com/dazory/diva2/tree/main/test/can_dbcparser)에서 확인할 수 있다.
+
+<br>
 
 **2. Decoding**<br>
 DBC파일을 파싱하여 읽을 수 있는 text형태로 바꿔주었다면 [CAN DBC File Explained - A Simple Intro [+Editor Playground]](https://www.csselectronics.com/screen/page/can-dbc-file-database-intro/language/en)을 참고하여 DBC파일 physical value로 해석할 수 있다. 예를 들어, Handle Angle을 해석하는 방법은 아래와 같다.
@@ -49,10 +51,12 @@ Little endian(unsigned)	: @1+
 "unit"			: "Deg"
 Receiver		: XXX
 ```
-위 정보를 통해 CAN ID=688일 때, 0비트부터 16비트만큼은 핸들 각도를 의미하며 scale값(=0.1)과 offset(=0)을 이용하여 physical value를 계산할 수 있다.
+위 정보를 통해 CAN ID=688일 때, 0비트부터 16비트만큼은 핸들 각도를 의미하며 scale값(=0.1)과 offset(=0)을 이용하여 physical value를 계산할 수 있음을 알 수 있다.
 
-** 3. Simple Example **<br>
-CAN sensor로부터 데이터를 읽어서 핸들 각도 정보를 physical value로 변환하는 가장 단순한 예제 코드는 다음과 같다.
+<br>
+
+**3. Simple Example**<br>
+CAN sensor로부터 데이터를 읽어서 핸들 각도 정보를 physical value로 변환하는 가장 단순한 예제 코드는 다음과 같다. [(Full Code)](https://github.com/dazory/diva2/blob/main/MobilePlatform/Sensing/CanSensingThread.cpp)
 ```{.cpp}
 // [Read 255bytes from CAN]
 int nbytes;
