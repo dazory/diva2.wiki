@@ -58,10 +58,33 @@ CAN sensor로부터 데이터를 읽어서 핸들 각도 정보를 physical valu
 int nbytes;
 nbytes = read(s, &frame, sizeof(struct can_frame));
 
-// [
+// [Extract a CAN_ID from the frame]
 int fid = frame.can_id;
 switch (fid)
 {
 case 688: // HANDLE_ANGLE = 688
 {
+   // [The information by DBC]
+   int bit_start = 0;
+   int bit_length = 16;
+   float scale = 0.1;
+   float offset = 0;
+
+   // [Extract a data from the frame]
+   char data[frame.can_dlc];
+   for (int i = 0; i < frame.can_dlc; i++)
+   {
+      data[i] = frame.data[i];
+      printf("%02X ", data[i]);
+   }
+
+   // [decoding from raw CAN bus data to physical value]
+   int dec = fromBytesToDec(data, bit_start, bit_length);
+   handleAngle = offset + scale * (float)dec;
+   printf("Handle Angle=%fDeg\n", offset + scale * (float)dec);
+   }
+}
+```
+
+
 
