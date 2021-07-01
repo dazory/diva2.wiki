@@ -53,7 +53,7 @@ Receiver		: XXX
 
 ** 3. Simple Example **<br>
 CAN sensor로부터 데이터를 읽어서 핸들 각도 정보를 physical value로 변환하는 가장 단순한 예제 코드는 다음과 같다.
-```
+```{.C++}
 // [Read 255bytes from CAN]
 int nbytes;
 nbytes = read(s, &frame, sizeof(struct can_frame));
