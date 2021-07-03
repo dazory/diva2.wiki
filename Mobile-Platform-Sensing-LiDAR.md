@@ -111,3 +111,49 @@ s_send_idx(*socket, SENSOR_LIDAR);
 s_send(*socket, zmqData);
 m.unlock();
 ```
+
+<br/>
+
+# CMakeLists.txt
+
+ **1. PCL & Boost**
+
+```cpp
+## Boost
+set(Boost_USE_MULTITHREADED ON)
+find_package(Boost 1.47.0 COMPONENTS system filesystem thread REQUIRED )
+set(INCLUDES ${INCLUDES} ${Boost_INCLUDE_DIRS} )
+set(LIBS ${LIBS} ${Boost_LIBRARIES} )
+
+## Use PCL
+find_package(Eigen3 REQUIRED)
+find_package(PCL 1.11.1 REQUIRED)
+include_directories(${PCL_INCLUDE_DIRS} ${PCL_LIBRARIES}) #헤더 디렉토리 지정(-I)
+link_directories(${PCL_LIBRARY_DIRS}) #라이브러리 디렉토리 지정 (-L)
+add_definitions(${PCL_DEFINITIONS}) #전처리기 메크로 추가 (-D)
+```
+
+ **2. ouster helper**
+
+```cpp
+add_library(ouster_helper STATIC ../../service/ouster/client.cpp 
+                          ../../service/ouster/os1_util.cpp 
+                          ../../service/ouster/impl/netcompat.cpp 
+                          ../../service/ouster/types.cpp)
+set_target_properties(ouster_helper PROPERTIES POSITION_INDEPENDENT_CODE ON)
+target_link_libraries(ouster_helper jsoncpp)
+target_include_directories(ouster_helper PUBLIC include)
+target_include_directories(ouster_helper SYSTEM PRIVATE ${jsoncpp_INCLUDE_DIRS})
+```
+
+ 
+
+ **3.   LiDAR 실행파일**
+
+```cpp
+set(SOURCE_MP_sensing 
+    main.cpp 
+    ...
+    LiDAR_SensingThread.cpp LiDAR_Sensing.cpp
+)
+```
