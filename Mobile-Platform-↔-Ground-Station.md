@@ -1,5 +1,6 @@
 # Mobile Platform ↔ Ground Station
 📝  Mobile Platform과 Ground Station(s) 모두 VPN server에 접속해 VPN에서 사용할 IP주소를 받는다. Ground Station에서 Mobile Platform의 vpn 주소로 connect하면 Mobile Platform에서 취득된 센서 데이터로 Mobile Platform과 동시에 실시간 시각화가 가능하다.
+<br/>
 
 # VPN Setting
 
@@ -11,7 +12,8 @@ OpenVPN설치방법과 서버, 클라이언트 생성은 아래 링크를 참고
 
 - 간단한 설치 : [https://www.cyberciti.biz/faq/ubuntu-18-04-lts-set-up-openvpn-server-in-5-minutes/](https://www.cyberciti.biz/faq/ubuntu-18-04-lts-set-up-openvpn-server-in-5-minutes/)
 
-      +) client to client : server.config에 다음을 추가한다.
+   +) client to client : server.config에 다음을 추가한다.
+
 
 ```cpp
 ...
@@ -54,10 +56,13 @@ or
 
 sudo systemctl stop openvpn@server
 ```
+<br/>
 
 ### .ovpn 전송
 
 **sftp**등을 이용하여 서버에서 만든 key를 다운받는다. 
+<br/>
+
 
 ### OpenVPN client 접속
 
@@ -70,12 +75,16 @@ openvpn --config (your_file_name_here).ovpn
 ```
 
 `Initialization Sequence Completed`가 뜨면 연결이 완료된 것으로 새로운 터미널을 열어서 사용한다.
+<br/>
+
 
 ### VPN연결 확인
 
 1. `ifconfig` 로 tun0 ip 확인한다. *ex) 10.8.0.x*
 2. `ping` 을 10.8.0.1(server)로 보내 VPN서버와 연결이 잘 되었는지 확인한다. 
 3. 인터넷이 되는지 확인한다.
+
+<br/>
 
 ### client-to-client 연결확인
 
