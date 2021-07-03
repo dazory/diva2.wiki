@@ -27,8 +27,7 @@
 
 NMEA 메세지를 수신 후 ','를 기준으로 파싱하여 원하는 데이터만 추출한다.
 
-DIVA2의 경우 Latitude, Longitude, HDOP를 사용한다.
-
+DIVA2의 경우 Latitude, Longitude, HDOP를 사용한다.   
 
 
 ### IMU
@@ -39,7 +38,7 @@ MSCL (Micro Strain Communication Library) 를 사용해 Serial 통신하여 MipD
 
 각 Packet내의 DataPoint에는 channel name과 이에 맞는 데이터값이 들어있다.
 
-DIVA2는 x y z 축 Acceleration 값을 추출하여 사용한다.
+DIVA2는 x y z 축 Acceleration 값을 추출하여 사용한다.   
 
 
 
