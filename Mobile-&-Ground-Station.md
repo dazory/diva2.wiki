@@ -1,6 +1,6 @@
 # DIVA2 Mobile & Ground Station
 
-#### 경로 수정
+### 경로 수정
 
 - mainwindow.cpp
 
@@ -22,7 +22,7 @@
 
   
 
-#### Streaming
+### Streaming
 
 ![image-20210703054134313](https://user-images.githubusercontent.com/60495897/124346046-8e054280-dc17-11eb-9a25-1d2543e6f4d5.png)
 
@@ -45,7 +45,7 @@
 
 
 
-#### Playback
+### Playback
 
 ![image-20210703062243731](https://user-images.githubusercontent.com/60495897/124346064-b3924c00-dc17-11eb-8c96-1837a508cb01.png)
 
