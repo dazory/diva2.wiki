@@ -1,3 +1,4 @@
+# Mobile Platform ↔ Ground Station
 📝  Mobile Platform과 Ground Station(s) 모두 VPN server에 접속해 VPN에서 사용할 IP주소를 받는다. Ground Station에서 Mobile Platform의 vpn 주소로 connect하면 Mobile Platform에서 취득된 센서 데이터로 Mobile Platform과 동시에 실시간 시각화가 가능하다.
 
 # VPN Setting
