@@ -29,7 +29,8 @@
 
 (1)센서 선택 -> (2)Initializing -> (3)Live Streaming -> (4)주행 완료 후 Streaming End
 
-![image-20210703063109107](C:\Users\lewis\AppData\Roaming\Typora\typora-user-images\image-20210703063109107.png)
+![image-20210703063109107](https://user-images.githubusercontent.com/60495897/124346071-bc831d80-dc17-11eb-8cad-bcbd6ac4f05d.png)
+
 
 ##### GPS : 현재 위치, 주행한 경로, 도로명주소, 위도&경도, 수신율
 
@@ -46,6 +47,7 @@
 
 #### Playback
 
-![image-20210703062243731](C:\Users\lewis\AppData\Roaming\Typora\typora-user-images\image-20210703062243731.png)
+![image-20210703062243731](https://user-images.githubusercontent.com/60495897/124346064-b3924c00-dc17-11eb-8c96-1837a508cb01.png)
+
 
 - (1)센서 선택 -> (2)Initializing -> (3)Get Log -> (4)날짜별 주행데이터 선택 -> (5)Download -> (6)Scene 선택 -> (7)Play
