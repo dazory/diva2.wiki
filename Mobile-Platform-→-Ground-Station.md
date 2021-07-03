@@ -20,16 +20,20 @@ push "route 10.8.0.0 255.255.255.0"
 - custom 설치 : [https://kkastory.tistory.com/13](https://kkastory.tistory.com/13)
 
 ⇒ VPN server에 접속할 때 password를 입력하게 하는 등 간단한 설치방법보다 다양하게 설정할 수 있다.
+<br/>
 
 ### OpenVPN server 실행
 
 ```cpp
 sudo systemctl status openvpn-server@server.service
 ```
+<br/>
 
 ### .ovpn 전송
 
 **sftp**등을 이용하여 서버에서 만든 key를 다운받는다.
+<br/>
+
 
 ### OpenVPN client 접속
 
@@ -42,5 +46,6 @@ openvpn --config (your_file_name_here).ovpn
 ```
 
 `Initialization Sequence Completed`가 뜨면 연결이 완료된 것으로 새로운 터미널을 열어서 사용한다.
+<br/>
 
 ### VPN연결 확인
