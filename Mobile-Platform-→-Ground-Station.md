@@ -42,7 +42,7 @@ sudo systemctl status openvpn-server@server.service
 
 .ovpn을 다운받은 폴더로 이동 후 아래 명령어를 실행하여 VPN서버에 접속한다.
 
-*not permitted ... ⇒ sudo로 실행한다.*
+*not permitted ... ⇒ `sudo`로 실행한다.*
 
 ```cpp
 openvpn --config (your_file_name_here).ovpn
