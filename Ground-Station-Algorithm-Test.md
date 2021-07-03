@@ -36,20 +36,20 @@ CAM sensor data에 대해 lane detection과 object detection 알고리즘만을 
 
 ### Test
 
-lane detection을 수행하기 위한 파일은 [diva2/storage/lane_detection]에 들어있다. 다음과 같은 세팅을 통해 테스트를 실행할 수 있다.
+lane detection을 수행하기 위한 파일은 [diva2/storage/lane_detection](https://github.com/dazory/diva2/tree/main/storage/lane_detection)에 들어있다. 다음과 같은 세팅을 통해 테스트를 실행할 수 있다.
 
-- data file : [diva2/storage/lane_detection/fcn_big_01.json]
+- data file : [diva2/storage/lane_detection/fcn_big_01.json](https://github.com/dazory/diva2/blob/main/storage/lane_detection/fcn_big_01.json)
 - config file : -
-- weight file : [diva2/storage/lane_detection/fcn_big_01.h5]
-- input file : [diva2/storage/lane_detection/images]
+- weight file : [diva2/storage/lane_detection/fcn_big_01.h5](https://github.com/dazory/diva2/blob/main/storage/lane_detection/fcn_big_01.h5)
+- input file : [diva2/storage/lane_detection/images](https://github.com/dazory/diva2/blob/main/storage/lane_detection/images)
 
 <br>
 
 object detection을 수행하기 위한 파일은 [diva2/storage/object_detection]에 들어있다. 다음과 같은 세팅을 통해 테스트를 실행할 수 있다.
 
-- data file : [diva2/storage/object_detection/obj.data]
-- config file : [diva2/storage/object_detection/cp.cfg]
-- weight file : [diva2/storage/object_detection/cp_best.weights]
+- data file : [diva2/storage/object_detection/obj.data](https://github.com/dazory/diva2/blob/main/storage/object_detection/obj.data)
+- config file : [diva2/storage/object_detection/cp.cfg](https://github.com/dazory/diva2/blob/main/storage/object_detection/cp.cfg)
+- weight file : [diva2/storage/object_detection/cp_best.weights](https://github.com/dazory/diva2/blob/main/storage/object_detection/cp_best.weights)
 - input file : 입력 이미지가 들어있는 디렉토리
 
 
