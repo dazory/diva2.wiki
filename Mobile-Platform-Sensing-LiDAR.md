@@ -92,8 +92,11 @@ sor.filter(*mLiDAR_Sensing.cloud_filtered);       //출력
   `leaf size`는 아래와 같이 **main.cpp**에서 sensingthread_LiDAR의 파라미터로 조절 가능하다.
 
 ```cpp
+//main.cpp
+...
 LiDAR_SensingThread mLiDARSensingThread;
 thread sensingthread_LiDAR(mLiDARSensingThread.run, &socket, ref(m), 0.1f); //0.1f = leaf_size
+...
 ```
 <br/>
  
