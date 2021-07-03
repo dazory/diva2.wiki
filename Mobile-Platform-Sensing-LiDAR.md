@@ -106,6 +106,7 @@ thread sensingthread_LiDAR(mLiDARSensingThread.run, &socket, ref(m), 0.1f); //0.
 **7. Parsing to Protocol Buffer and Sereialize**
 
 ```cpp
+// [Parsing to Proto]
 pLiDAR.set_size(mLiDAR_Sensing.cloud_filtered->size());
 
 ...
