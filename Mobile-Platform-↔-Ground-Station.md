@@ -25,6 +25,8 @@ push "route 10.8.0.0 255.255.255.0"
 
 ⇒ VPN server에 접속할 때 password를 입력하게 하는 등 간단한 설치방법보다 다양하게 설정할 수 있다.
 
+<br/>
+
 ### OpenVPN server 실행 및 종료
 
 - 실행
