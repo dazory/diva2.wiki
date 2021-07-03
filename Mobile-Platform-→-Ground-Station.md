@@ -5,6 +5,8 @@
 
 `OpenVPN` : OpenVPN Technologies, Inc. 에서 제작하여 배포하는오픈소스 VPN
 
+<br/>
+
 OpenVPN설치방법과 서버, 클라이언트 생성은 아래 링크를 참고한다.
 
 - 간단한 설치 : [https://www.cyberciti.biz/faq/ubuntu-18-04-lts-set-up-openvpn-server-in-5-minutes/](https://www.cyberciti.biz/faq/ubuntu-18-04-lts-set-up-openvpn-server-in-5-minutes/)
