@@ -94,9 +94,13 @@ openvpn --config (your_file_name_here).ovpn
 
 `ping` 을 Ground Station혹은 Mobile Platform에 해당하는 IP주소(10.8.0.x)로 보내 패킷을 받는지 확인한다.
 
+<br/>
+
 # Ground Station address setting
 
 Mobile Platform에서 Publish하고있는 센서 데이터를 받아 Ground Station에서 실시간으로 시각화하기 위해서는 Mobile Platform과 연결이 필요하다.
+
+<br/>
 
 ✔️ **GroundStation / Visualization** 의 다음 5가지 파일에서 connect()의 주소를 VPN서버로 부터 부여된 Mobile Platform의 IP로 수정한 뒤 실행한다. 
 
