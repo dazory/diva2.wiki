@@ -24,7 +24,8 @@
 
 #### Streaming
 
-![image-20210703054134313](C:\Users\lewis\AppData\Roaming\Typora\typora-user-images\image-20210703054134313.png)
+![image-20210703054134313](https://user-images.githubusercontent.com/60495897/124346046-8e054280-dc17-11eb-9a25-1d2543e6f4d5.png)
+
 
 (1)센서 선택 -> (2)Initializing -> (3)Live Streaming -> (4)주행 완료 후 Streaming End
 
