@@ -9,7 +9,7 @@ OpenVPN설치방법과 서버, 클라이언트 생성은 아래 링크를 참고
 
 - 간단한 설치 : [https://www.cyberciti.biz/faq/ubuntu-18-04-lts-set-up-openvpn-server-in-5-minutes/](https://www.cyberciti.biz/faq/ubuntu-18-04-lts-set-up-openvpn-server-in-5-minutes/)
 
-+) client to client : server.config에 다음을 추가한다.
+ +) client to client : server.config에 다음을 추가한다.
 
 ```cpp
 ...
