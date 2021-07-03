@@ -110,6 +110,7 @@ thread sensingthread_LiDAR(mLiDARSensingThread.run, &socket, ref(m), 0.1f); //0.
 pLiDAR.set_size(mLiDAR_Sensing.cloud_filtered->size());
 
 ...
+
 // <Serialization>
 int data_len = pLiDAR.ByteSize();
 unsigned char data[data_len] = "\0";
