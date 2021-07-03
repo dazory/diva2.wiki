@@ -1,0 +1,104 @@
+# Mobile Platform Sensing LiDAR
+
+
+# Notice
+
+**사용한 LiDAR** : Ouster 3D LiDAR OS1
+
+ouster github : [https://github.com/ouster-lidar/ouster_example](https://github.com/ouster-lidar/ouster_example)를 참고하여 `/service/ouster` 를 구성하였다.
+
+### 💫 라이더의 이더넷 연결은 잘 되었는데 코드가 실행이 되지 않는 경우
+
+1. `/service/ouster`중 ouster github 업데이트 내용 확인하기 ⇒ ouster_client 위주로
+2.  firmware image 업데이트 ⇒ LiDAR setting(os1_host 10.5.5.1)이 리셋되므로 신중하게 결정
+
+# Ethernet Setting
+
+### Settings > Netwrok > Wired > IPv4
+
+IPv4 Method : Manual
+Addresses : 10.5.5.2(Address) 255.255.255.0(Netmask)
+
+# 동작방식
+
+[**LiDAR_SensingThread.cpp**](https://github.com/dazory/diva2/blob/main/MobilePlatform/Sensing/LiDAR_SensingThread.cpp)
+
+1. **LiDAR initialize** 
+
+```cpp
+if (USE_LiDAR == 1)
+    {
+        cout << "Configuring sensor: " << os1_host
+             << " UDP Destination:" << os1_udp_dest << std::endl;
+        cli = ouster::sensor::init_client(os1_host, os1_udp_dest, mode,
+                                          ouster::sensor::TIME_FROM_INTERNAL_OSC, lidar_port, imu_port);
+        cout << "init_client" << endl;
+    }
+```
+
+- os1_host : 10.5.5.1
+- os1_udp_dest : 10.5.5.2
+
+ 
+
+ **2.  poll_client**
+
+  LiDAR 데이터가 읽을 준비가 되어있거나, 에러가 발생했지 `client_state` s를 리턴한다. 
+
+- if lidar data is ready to read : (s & LIDAR_DATA) = TRUE
+- if an error occured : (s & ERROR) = TRUE
+
+**3.**  **read_lidar_packet**
+  
+LiDAR로 부터 데이터를 읽어온다.   
+
+ **4. WritePCD**
+
+  Point Cloud에 LiDAR에서 취득한 point들을 담는다. 
+
+ 
+
+  **5. savePCDFile**
+   WritePCD에서 담았던 cloud를 PCD파일로 저장한다.
+
+```cpp
+pcl::io::savePCDFile(name, *mLiDAR_Sensing.cloud, true);
+```
+
+ **6. VoxelGrid**
+
+  `leaf size`로 downsampling 정도를 조절한다. 
+
+  `leaf size`는 아래와 같이 main.cpp에서 sensingthread_LiDAR의 파라미터로 조절 가능하다.
+
+```cpp
+LiDAR_SensingThread mLiDARSensingThread;
+thread sensingthread_LiDAR(mLiDARSensingThread.run, &socket, ref(m), **0.1f**);
+```
+
+ 
+
+ 
+
+**7. Parsing to Protocol Buffer and Sereialize**
+
+```cpp
+pLiDAR.set_size(mLiDAR_Sensing.cloud_filtered->size());
+
+...
+
+int data_len = pLiDAR.ByteSize();
+unsigned char data[data_len] = "\0";
+pLiDAR.SerializeToArray(data, data_len);
+```
+
+  **8. Send to Visualization using ZeroMQ**
+
+```cpp
+zmq::message_t zmqData(data_len);
+memcpy((void *)zmqData.data(), data, data_len);
+m.lock();
+s_send_idx(*socket, SENSOR_LIDAR);
+s_send(*socket, zmqData);
+m.unlock();
+```
