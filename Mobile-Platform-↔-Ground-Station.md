@@ -121,7 +121,7 @@ void gpsThread::run() {
 
 zmq::context_t ctx(1);
 zmq::socket_t gps_sub(ctx, ZMQ_SUB);
-gps_sub.connect("tcp://Mobile_Plarform's_IP(VPN)_here:5563"); //ex) 10.8.0.8
+gps_sub.connect("tcp://Mobile_Platform's_IP(VPN)_here:5563"); //ex) 10.8.0.8
 
 ...
 }
