@@ -71,9 +71,8 @@ LiDAR로 부터 데이터를 읽어온다.
 ```cpp
 //[ save PCD ]
 sprintf(cSn, "%04d%02d%02d%02d%02d%02d%03d",
-                        ts->tm_year + 1900, ts->tm_mon + 1, ts->tm_mday, ts->tm_hour, ts->tm_min, ts->tm_sec, msc);
-sprintf(cSn, "%04d%02d%02d%02d%02d%02d%03d",
-                        ts->tm_year + 1900, ts->tm_mon + 1, ts->tm_mday, ts->tm_hour, ts->tm_min, ts->tm_sec, msc);
+                        ts->tm_year + 1900, ts->tm_mon + 1, ts->tm_mday, ts->tm_hour, string ttt(cSn);
+string name = "/home/diva2/DIVA2data/"+timestamp+"_0/LiDAR/PCD/LiDAR_" + ttt + ".pcd";
 pcl::io::savePCDFile(name, *mLiDAR_Sensing.cloud, true);
 ```
 <br/>
@@ -81,6 +80,14 @@ pcl::io::savePCDFile(name, *mLiDAR_Sensing.cloud, true);
  **6. VoxelGrid**
 
   `leaf size`로 downsampling 정도를 조절한다. 
+
+```cpp
+// [ downsampling ]
+pcl::VoxelGrid<pcl::PointXYZ> sor;
+sor.setInputCloud(mLiDAR_Sensing.cloud);          //입력
+sor.setLeafSize(leaf_size, leaf_size, leaf_size); //leaf size 조절
+sor.filter(*mLiDAR_Sensing.cloud_filtered);       //출력
+```
 
   `leaf size`는 아래와 같이 **main.cpp**에서 sensingthread_LiDAR의 파라미터로 조절 가능하다.
 
