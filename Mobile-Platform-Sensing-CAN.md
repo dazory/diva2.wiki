@@ -11,6 +11,8 @@
 
 [craigpeacock/CAN-Examples](https://github.com/craigpeacock/CAN-Examples)은 간단한 CAN data를 주고받는 프로그램 코드를 포함한다.
 
+※차량의 CAN 센서와 연결 후 통신하기 위해서는 [diva2/service/setSocketCan.sh](https://github.com/dazory/diva2/blob/main/service/setSocketCan.sh)을 실행해야 한다.※
+
 <br>
 
 ## DBC파일 분석하는 방법
