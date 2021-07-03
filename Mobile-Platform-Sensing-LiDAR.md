@@ -66,12 +66,12 @@ LiDAR로 부터 데이터를 읽어온다.
 <br/>
 
   **5. savePCDFile**
-   WritePCD에서 담았던 cloud를 PCD파일로 저장한다.
+   
+WritePCD에서 담았던 cloud를 PCD파일로 저장한다.
 
 ```cpp
 //[ save PCD ]
-sprintf(cSn, "%04d%02d%02d%02d%02d%02d%03d",
-                        ts->tm_year + 1900, ts->tm_mon + 1, ts->tm_mday, ts->tm_hour, string ttt(cSn);
+sprintf(cSn, "%04d%02d%02d%02d%02d%02d%03d", ts->tm_year + 1900, ts->tm_mon + 1, ts->tm_mday, ts->tm_hour, string ttt(cSn);
 string name = "/home/diva2/DIVA2data/"+timestamp+"_0/LiDAR/PCD/LiDAR_" + ttt + ".pcd";
 pcl::io::savePCDFile(name, *mLiDAR_Sensing.cloud, true);
 ```
