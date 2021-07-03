@@ -1,5 +1,66 @@
 # Algorithm Test
 
+## File Tree
+```
+├─ diva2
+│  ├─ build
+│  │      └─ GroundStation
+│  │            ├─ AlgorithmTesting
+│  │            └─ AlgorithmTesting_GUI
+│  │                 └─ diva_algorithm 
+│  ├─ GroundStation
+│  │      ├─ AlgorithmTesting
+│  │      └─ AlgorithmTesting_GUI
+...
+```
+### AlgorithmTesting_GUI
+build하기 전에 [diva2/GroundStation/AlgorithmTesting_GUI/ModelRunThread.cpp](https://github.com/dazory/diva2/blob/main/GroundStation/AlgorithmTesting_GUI/ModelRunThread.cpp)에서 다음의 절대경로를 본인의 경로로 수정해주어야 한다.
+``` cpp
+    if(sensorIdx == Sensor::cam){
+        if(algorithmIdx==0) // lane detection
+        {
+            command += "cd /home/diva2/diva2/GroundStation/AlgorithmTesting/lane_detection_algorithm/ ";
+            ... 
+        }else if(algorithmIdx==1) // object detection
+        {
+            command += "cd /home/diva2/diva2/GroundStation/obj_detection/darknet/ ";
+            ... 
+```
+
+Qt를 이용하여 프로그래밍한 AlgorithmTesting의 GUI에 관한 파일이 들어있다.
+build에서 `make`를 통해 `build/GroundStation/AlgorithmTesting_GUI/diva_algorithm` 실행파일을 생성할 수 있다.
+`./diva_algorithm` 명령어를 통해 GUI를 실행할 수 있으며 실행 결과는 아래와 같다.
+![diva_algorithm](https://user-images.githubusercontent.com/81455416/124360882-2aa30100-dc67-11eb-928a-dbd64c1f00b9.png)
+
+CAM sensor data에 대해 lane detection과 object detection 알고리즘만을 지원한다.
+
+### Test
+
+lane detection을 수행하기 위한 파일은 [diva2/storage/lane_detection]에 들어있다. 다음과 같은 세팅을 통해 테스트를 실행할 수 있다.
+
+- data file : [diva2/storage/lane_detection/fcn_big_01.json]
+- config file : -
+- weight file : [diva2/storage/lane_detection/fcn_big_01.h5]
+- input file : [diva2/storage/lane_detection/images]
+
+<br>
+
+object detection을 수행하기 위한 파일은 [diva2/storage/object_detection]에 들어있다. 다음과 같은 세팅을 통해 테스트를 실행할 수 있다.
+
+- data file : [diva2/storage/object_detection/obj.data]
+- config file : [diva2/storage/object_detection/cp.cfg]
+- weight file : [diva2/storage/object_detection/cp_best.weights]
+- input file : 입력 이미지가 들어있는 디렉토리
+
+
+
+
+<br>
+
+---
+<br>
+
+
 ## 동작 방식
 **1. mainwindow의 play button [(link)](https://github.com/dazory/diva2/blob/dev/GroundStation/AlgorithmTesting_ka/mainwindow.cpp)**
 
@@ -220,10 +281,11 @@ modelRunThread는 알고리즘을 실행하여 algorithmThread에 그 결과를 
 ```
 system command를 이용하여 파라미터 세팅 및 알고리즘을 실행한다.
 
+
+## References
+
 _**2.1. lane_detection**_
 lane detection 알고리즘은 [BuiKhoi/DigitalRace2019](https://github.com/BuiKhoi/DigitalRace2019/blob/84877c6a4095b7d6f259faa200ed00ee2402d1ec/offline_codes/lane_segmentation/lane_model.py)을 참고하여 작성했다.
-
-> system command의 파라미터를 이용하여 `model_path`, `weights_path`, `image_path`를 넘겨주는 것이 무슨 일인지 작동하지 않았다. 추후 수정해야 할 부분 (2021.07.01)
 
 _**2.2. object_detection**_
 lane detection 알고리즘은 [BuiKhoi/DigitalRace2019](https://github.com/BuiKhoi/DigitalRace2019/blob/84877c6a4095b7d6f259faa200ed00ee2402d1ec/offline_codes/lane_segmentation/lane_model.py)을 참고하여 작성했다.
