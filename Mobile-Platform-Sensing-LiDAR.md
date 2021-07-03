@@ -69,6 +69,11 @@ LiDAR로 부터 데이터를 읽어온다.
    WritePCD에서 담았던 cloud를 PCD파일로 저장한다.
 
 ```cpp
+//[ save PCD ]
+sprintf(cSn, "%04d%02d%02d%02d%02d%02d%03d",
+                        ts->tm_year + 1900, ts->tm_mon + 1, ts->tm_mday, ts->tm_hour, ts->tm_min, ts->tm_sec, msc);
+sprintf(cSn, "%04d%02d%02d%02d%02d%02d%03d",
+                        ts->tm_year + 1900, ts->tm_mon + 1, ts->tm_mday, ts->tm_hour, ts->tm_min, ts->tm_sec, msc);
 pcl::io::savePCDFile(name, *mLiDAR_Sensing.cloud, true);
 ```
 <br/>
@@ -77,7 +82,7 @@ pcl::io::savePCDFile(name, *mLiDAR_Sensing.cloud, true);
 
   `leaf size`로 downsampling 정도를 조절한다. 
 
-  `leaf size`는 아래와 같이 main.cpp에서 sensingthread_LiDAR의 파라미터로 조절 가능하다.
+  `leaf size`는 아래와 같이 **main.cpp**에서 sensingthread_LiDAR의 파라미터로 조절 가능하다.
 
 ```cpp
 LiDAR_SensingThread mLiDARSensingThread;
@@ -94,7 +99,7 @@ thread sensingthread_LiDAR(mLiDARSensingThread.run, &socket, ref(m), 0.1f); //0.
 pLiDAR.set_size(mLiDAR_Sensing.cloud_filtered->size());
 
 ...
-
+// <Serialization>
 int data_len = pLiDAR.ByteSize();
 unsigned char data[data_len] = "\0";
 pLiDAR.SerializeToArray(data, data_len);
@@ -104,6 +109,7 @@ pLiDAR.SerializeToArray(data, data_len);
   **8. Send to Visualization using ZeroMQ**
 
 ```cpp
+// <Send>
 zmq::message_t zmqData(data_len);
 memcpy((void *)zmqData.data(), data, data_len);
 m.lock();
