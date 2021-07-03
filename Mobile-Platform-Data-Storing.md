@@ -2,9 +2,11 @@
 
 💾cam, lidar, gps, imu, can 다섯가지 센서 데이터 모두 csv 파일로 저장된다.
 
+
 # **저장 과정**
 
-1. **폴더 생성**
+
+**1. 폴더 생성**
 
 main문에서 
 
@@ -92,25 +94,31 @@ lidar와 cam은 원본 사진과 pcd 파일도 함께 저장한다.
 
 **저장 목록**
 
-**<gps>** 
+
+**gps** 
 
 timestamp, latitude, longtitude, horixontaldilutionofprecision
 
-**<imu>**
+
+**imu**
 
 timestamp, scaledaccelx, scaledaccely, scaleaccelz
 
-**<can>**
+
+**can**
 
 timestamp, handle_angle, turnlight, vehiclespeed, gear
 
-**<cam>**
+
+**cam**
 
 timestamp
 
-**<lidar>**
+
+**lidar**
 
 timestamp
+
 
 cam과 lidar는 
 
