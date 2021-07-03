@@ -64,6 +64,7 @@ sudo systemctl stop openvpn@server
 ### .ovpn 전송
 
 **sftp**등을 이용하여 서버에서 만든 key를 다운받는다. 
+
 <br/>
 
 
