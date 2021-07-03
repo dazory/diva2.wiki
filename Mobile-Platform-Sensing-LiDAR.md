@@ -77,11 +77,11 @@ pcl::io::savePCDFile(name, *mLiDAR_Sensing.cloud, true);
 
   `leaf size`로 downsampling 정도를 조절한다. 
 
-  `leaf size`는 아래와 같이 main.cpp에서 sensingthread_LiDAR의 파라미터로 조절 가능하다.
+  `leaf size`는 아래와 같이 main.cpp에서 sensingthread_LiDAR의 파라미터(0.1f)로 조절 가능하다.
 
 ```cpp
 LiDAR_SensingThread mLiDARSensingThread;
-thread sensingthread_LiDAR(mLiDARSensingThread.run, &socket, ref(m), **0.1f**);
+thread sensingthread_LiDAR(mLiDARSensingThread.run, &socket, ref(m), 0.1f);
 ```
 <br/>
  
