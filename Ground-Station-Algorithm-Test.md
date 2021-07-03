@@ -49,9 +49,9 @@ object detection을 수행하기 위한 파일은 [diva2/storage/object_detectio
 
 - data file : [diva2/storage/object_detection/obj.data](https://github.com/dazory/diva2/blob/main/storage/object_detection/obj.data)
 - config file : [diva2/storage/object_detection/cp.cfg](https://github.com/dazory/diva2/blob/main/storage/object_detection/cp.cfg)
-- weight file : [diva2/storage/object_detection/cp_best.weights](https://github.com/dazory/diva2/blob/main/storage/object_detection/cp_best.weights)
+- weight file : [cp_best.weights](https://www.notion.so/obj_detection-6444284f3c4849b3b578299a4aaeeb47#02f7d36bd1b641b2930fa6edbc2ab3fa)
 - input file : 입력 이미지가 들어있는 디렉토리
-
+※ weight file은 크키가 너무 크므로 [여기](https://www.notion.so/obj_detection-6444284f3c4849b3b578299a4aaeeb47#02f7d36bd1b641b2930fa6edbc2ab3fa)에서 다운받아 사용한다. ※
 
 
 
