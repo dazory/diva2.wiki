@@ -16,6 +16,7 @@ build시 설치한 protocol buffer와 DIVA2의 protocol buffer의 버전과 다�
 #error incompatible with your Protocol Buffer headers. Please
 #error regenerate this file with a newer version of protoc.
 #endif
+...
 ```
 <br/>
 
