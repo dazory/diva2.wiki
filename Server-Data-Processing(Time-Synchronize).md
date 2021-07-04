@@ -16,7 +16,7 @@ MakeJson* j = new MakeJson("json 파일들이 저장될 위치");
 ```
 <br/>
 
-[TimeSynchronization/main.cpp](https://github.com/dazory/diva2/blob/main/Server/TimeSynchronization/makejsonThread.cpp)
+[TimeSynchronization/main.cpp](https://github.com/dazory/diva2/blob/main/Server/TimeSynchronization/main.cpp)
 
 ```cpp
 string command = "mkdir -p json 폴더 만들어질 위치"
