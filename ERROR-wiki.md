@@ -61,6 +61,6 @@ build시 설치한 protocol buffer와 DIVA2의 protocol buffer의 버전과 다�
 
 ``` cpp
 enum {
-  CV_CAP_PROP_FPS =5,
+  CV_CAP_PROP_FPS =5
 };
 ```
