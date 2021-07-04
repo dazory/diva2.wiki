@@ -97,3 +97,20 @@ cout<<"make Can json"<<endl;
 
 delete j;
 ```
+<br/>
+
+## **데이터 가공 과정**
+① gps의 timestamp 기준으로 시간동기화
+
+② 시간동기화 한 데이터를 frame으로 묶고, 토큰 값을 부여하여 연결
+
+③ 200개의 frame을 묶어 한 개의 scene을 구성
+
+④ 주행데이터와 가공된 각 센서의 데이터가 json 파일로 저장
+
+<br/>
+
+## **코드 실행 후 저장된 json 파일 목록**
+JSON 폴더 내부에 다음과 같은 이름으로 9개의 json파일이 저장된다.
+
+log.json, sensor.json, frame.json, scene.json, cam_data.json, lidar_data.json, gps_data.json, imu_data.json, can_data.json
