@@ -1,4 +1,4 @@
-# [👾 Welcome to DIVA2 Wiki 👾](https://github.com/dazory/diva2/wiki)
+## [👾 Welcome to DIVA2 Wiki 👾](https://github.com/dazory/diva2/wiki)
 * **🚘 Mobile Platform**
    * Sensing
       * [GPS, IMU, CAM](https://github.com/dazory/diva2/wiki/Mobile-Platform-Sensing-GPS-IMU-CAM)
