@@ -4,15 +4,15 @@
 
 <br/>
 
-# **경로 수정**
+## **경로 수정**
 
-[Sensorname]SensingThread.cpp
+[MobilePlatform/Sensing/~SensingThread.cpp](https://github.com/dazory/diva2/blob/main/MobilePlatform/Sensing/CamSensingThread.cpp)
 
 ```cpp
 // <make csv file>
-    string path = " ";
-    fstream dataFile;
-    dataFile.open(path, ios::out);
+string path = " ";
+fstream dataFile;
+dataFile.open(path, ios::out);
 ```
 
 string path = " "에 csv file이 저장될 위치와 저장하고 싶은 csv file 이름을 적어준다.
@@ -24,13 +24,15 @@ string path = " "에 csv file이 저장될 위치와 저장하고 싶은 csv fil
 
 **1. 폴더 생성**
 
+[MobilePlatform/Sensing/main.cpp](https://github.com/dazory/diva2/blob/main/MobilePlatform/Sensing/main.cpp)
+
 main문에서 /home/diva2 경로 안에
 
 DIVA2_DATA/timestamp_0 폴더가 생성되며, 
 
 그 폴더 안에 CAM, LiDAR, GPS, IMU, CAN 폴더가 생성된다.
 
-CAM/JPG, LiDAR/PCD 파일도 함께 생성된다.
+CAM/JPG, LiDAR/PCD 폴더도 함께 생성된다.
 
 ```cpp
     time_t system_time;
@@ -68,7 +70,7 @@ CAM/JPG, LiDAR/PCD 파일도 함께 생성된다.
     fstream dataFile;
     dataFile.open(path, ios::out);
 ```
-csv 파일이 생성되고, 그 안에 sensing한 data들이 저장된다.
+위와 같은 파일명으로 csv 파일이 생성된다.
 
 
 
@@ -110,13 +112,13 @@ csv 파일 안에 sensing한 데이터들을 저장한다. lidar와 cam은 csv �
 # **저장 목록**
 
 
-**gps** - timestamp, latitude, longtitude, horixontaldilutionofprecision
+**gps** - timestamp, latitude(위도), longitude(경도), horixontaldilutionofprecision(수평위치오차)
 
 
 **imu** - timestamp, scaledaccelx, scaledaccely, scaleaccelz
 
 
-**can** - timestamp, handle_angle, turnlight, vehiclespeed, gear
+**can** - timestamp, handle_angle(핸들 각도), turnlight(깜빡이), vehiclespeed(속도), gear(기어)
 
 
 **cam** - timestamp
