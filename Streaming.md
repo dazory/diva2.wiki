@@ -33,14 +33,14 @@
 
 (4) 주행 완료 후 Streaming End 
 
-(5) 저장된 주행 데이터 서버로 전송<br/><br/>
+(5) 저장된 주행 데이터 서버로 전송
 ```shell
 #send_file.exp
 
 rsync -avzhP <주행데이터 폴더> cvlab2@165.246.39.124:~/DIVA2/diva2-server/DIVA2data/
 ```
 
-
+<br/><br/>
 구동 화면은 다음 그림과 같다. 
 
 
