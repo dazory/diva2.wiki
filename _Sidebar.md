@@ -16,4 +16,4 @@
    * [Algorithm Test](https://github.com/dazory/diva2/wiki/Ground-Station-Algorithm-Test)
 
 
-* **😣 Error Wiki**
+* **[😣 Error Wiki](https://github.com/dazory/diva2/wiki/ERROR-wiki)**
