@@ -94,7 +94,6 @@ $ openvpn --config (your_file_name_here).ovpn
 ### client-to-client 연결확인
 
 1. `ping` 을 Ground Station혹은 Mobile Platform에 해당하는 IP주소(10.8.0.x)로 보내 패킷을 받는지 확인한다.
-
 2.  `netcat` 으로 클라이언트 간 채팅을 통해 확인할 수도 있다. 이 방법은 VPN서버와도 가능하다.
 
 netcat 서버로 사용할 유저는 아래와 같은 명령어를 실행한다. (1194=port 번호)
