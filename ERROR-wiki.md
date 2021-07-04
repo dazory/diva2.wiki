@@ -85,3 +85,28 @@ enum {
   CV_INTER_LINEAR =1
 };
 ```
+
+<br>
+
+## zeroMQ를 사용하는데 bind가 -1을 return하는 경우
+
+해당 port 번호가 이미 사용중인 경우이다. 다음의 명령어를 통해 port의 사용 상태를 확인할 수 있다.
+``` bash
+netstat -nap | grep 9899
+```
+
+result:
+
+``` bash
+(Not all processes could be identified, non-owned process info
+ will not be shown, you would have to be root to see it all.)
+tcp        0      0 0.0.0.0:9899            0.0.0.0:*               LISTEN      1301/./darknet    
+```
+
+다음의 명령어를 통해 해당 포트를 삭제할 수 있다.
+
+``` bash
+kill -9 1301
+```
+
+여기서 `1301`은 해당 포트를 사용하는 프로세스의 ID임에 유의한다.
