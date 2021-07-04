@@ -33,31 +33,31 @@ push "route 10.8.0.0 255.255.255.0"
 - 실행
 
 ```cpp
-sudo systemctl start openvpn-server@server.service
+$ sudo systemctl start openvpn-server@server.service
 
 or
 
-sudo systemctl start openvpn@server
+$ sudo systemctl start openvpn@server
 ```
 
 - 동작여부 확인
 
 ```cpp
-sudo systemctl status openvpn-server@server.service
+$ sudo systemctl status openvpn-server@server.service
 
 or
 
-sudo systemctl status openvpn@server
+$ sudo systemctl status openvpn@server
 ```
 
 - 종료
 
 ```cpp
-sudo systemctl stop openvpn-server@server.service
+$ sudo systemctl stop openvpn-server@server.service
 
 or
 
-sudo systemctl stop openvpn@server
+$ sudo systemctl stop openvpn@server
 ```
 <br/>
 
@@ -75,7 +75,7 @@ sudo systemctl stop openvpn@server
 *not permitted ... ⇒ sudo로 실행한다.*
 
 ```cpp
-openvpn --config (your_file_name_here).ovpn
+$ openvpn --config (your_file_name_here).ovpn
 ```
 
 `Initialization Sequence Completed`가 뜨면 연결이 완료된 것으로 새로운 터미널을 열어서 사용한다.
@@ -94,6 +94,22 @@ openvpn --config (your_file_name_here).ovpn
 ### client-to-client 연결확인
 
 `ping` 을 Ground Station혹은 Mobile Platform에 해당하는 IP주소(10.8.0.x)로 보내 패킷을 받는지 확인한다.
+2.  `netcat` 으로 클라이언트 간 채팅을 통해 확인할 수도 있다. 이 방법은 VPN서버와도 가능하다.
+
+netcat 서버로 사용할 유저는 아래와 같은 명령어를 실행한다. (1194=port 번호)
+
+```jsx
+$ nc -l 1194
+```
+
+netcat 클라이언트로 사용할 유저는 netcat서버의 IP를 입력하고 실행한다.
+
+```jsx
+$ nc 10.8.0.6 1194
+```
+
+연결이 완료되면 터미널창에서 메세지를 주고받을 수 있다. 
+
 
 <br/>
 
