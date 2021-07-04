@@ -1,4 +1,4 @@
-# Server
+# Server 
 
 # Server 주요 기능
 
@@ -6,7 +6,9 @@
 - (Data Processing)Mobile Platform으로부터 수신한 데이터를 시간동기화 및 데이터 가공
 - (Data Storing)가공된 데이터를 DB에 저장
 
-# **경로 수정**
+# Data Processing
+
+## **경로 수정**<br/>
 
 
 🕒**데이터 가공(시간동기화)**
@@ -17,7 +19,7 @@
 
 ```cpp
 MakeJson* j = new MakeJson(" **json 파일들이 저장될 위치**");
-```
+```<br/>
 
 
 **TimeSynchronization/main.cpp**
@@ -27,7 +29,7 @@ string command = "mkdir -p json **파일 만들어질 위치**"
 ```
 
 
-💾**데이터 저장**
+<br/>💾**데이터 저장**
 
 
 **DBStoring/~StoringThread.cpp**
@@ -54,7 +56,7 @@ mobileplatform에서 server로 취득한 데이터 폴더 전송
 
 위 경로에 데이터가 저장된 것을 확인한다.
 
-**2. JSON 폴더 생성**
+<br/>**2. JSON 폴더 생성**
 
 ```cpp
 string command = "mkdir -p /home/cvlab2/DIVA2/diva2-server/DIVA2_DATA/"+timestamp+"_0/JSON";
