@@ -64,3 +64,20 @@ enum {
   CV_CAP_PROP_FPS =5
 };
 ```
+
+<br>
+
+## ‘CV_INTER_LINEAR’ was not declared in this scope
+
+``` bash
+/home/diva2/diva2/MobilePlatform/Sensing/CamSensingThread.cpp:62:54: error: ‘CV_INTER_LINEAR’ was not declared in this scope
+       resize(frame_org, frame, Size(640, 360), 0, 0, CV_INTER_LINEAR);
+```
+
+`diva2/MobilePlatform/Sensing/CamSensingThread.h` 파일에 다음과 같이 `CV_INTER_LINEAR`를 선언해준다.
+
+``` cpp
+enum {
+  CV_INTER_LINEAR =1
+};
+```
