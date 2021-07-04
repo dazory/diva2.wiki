@@ -44,6 +44,21 @@ lane detection는 다음과 같은 세팅을 통해 테스트를 실행할 수 �
 - weight file : `diva2/storage/lane_detection/fcn_big_01.h5`
 - input file : `diva2/storage/lane_detection/images`
 
+> 알고리즘의 제약으로 인해 input file이 존재하는 디렉토리의 상위 디렉토리 내에 `result` directory가 존재해야 `core dumped` error를 방지할 수 있다. 또한 상위디렉토리의 상위 디렉토리 내에 역시 `result` directory가 존재하고, 그 안에 `result.txt` 파일이 존재해야 한다. 가령 아래와 같이 directory를 구성할 수 있다.
+> ```
+> ├─ user
+> │  ├─ algorithm_resources
+> │  │      ├─ lane_detection
+> │  │      ├─ object_detection
+> │  │      │     ├─ obj.data
+> │  │      │     ├─ cp.cfg
+> │  │      │     ├─ cp_best.weights
+> │  │      │     └─ result ◂─────────── ★very important★
+> │  │      └─ result ◂───────────────── ★very important★
+> │  │            └─ result.txt ◂─────── ★very important★
+> ```
+> 이러한 디렉토리구조를 무시하는 경우 core dumped가 발생할 수 있다.
+
 <br>
 
 object detection을 수행하기 위한 파일은 [diva2/storage/object_detection]에 들어있다. 다음과 같은 세팅을 통해 테스트를 실행할 수 있다.
@@ -52,6 +67,21 @@ object detection을 수행하기 위한 파일은 [diva2/storage/object_detectio
 - config file : `diva2/storage/object_detection/cp.cfg`
 - weight file : `cp_best.weights`
 - input file : 입력 이미지가 들어있는 디렉토리
+
+object detection은 darknet 파일을 통해 실행된다. darknet파일은 `diva2/GroundStation/AlgorithmTesting/obj_detection/darknet`에서 다음의 명령어를 통해 얻어진다.
+
+``` bash
+cmake .
+make
+``` 
+
+> CUDA가 없다면 `cmake . -DENABLE_CUDA=OFF`으로 대체하면 된다.
+
+> 어떤 PC에서는 build 안에서 `cmake ..`가 안되므로 `darknet` 디렉토리에서 `cmake .`를 해주어야 한다. 하지만 또 어떤 PC에서는 `mkdir build && cd build && cmake .. && make`가 가능하다.
+
+> make를 수행하면 분명 error가 날 것이다. error때문에 완전히 make가 되지 않더라도 `[ 98%] Linking CXX executable darknet`만 되면 사용가능하다. 이 error로인해 root의 `CMakeLists.txt`와 darknet의 `CMakeLists.txt`를 연결하지 않았다.
+
+ 
 
 
 
