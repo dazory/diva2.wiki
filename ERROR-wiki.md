@@ -18,6 +18,7 @@ build시 설치한 protocol buffer와 DIVA2의 protocol buffer의 버전과 다�
 <br/>
 
 **해결방법**
+
 sensors.pb.h에서 직접 버전을 수정하는 것으로는 에러를 해결할 수 없다. 아래의 방법을 시도하면 `sensors.pb.cc`로 부터 새로운 `sensors.pb.h`가 생성된다.
 
 `/protobuf/sensors.pb.h` 삭제
