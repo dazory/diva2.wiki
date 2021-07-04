@@ -34,6 +34,8 @@
 (4) 주행 완료 후 Streaming End
 
 
+구동 화면은 다음 그림과 같다. 
+
 
 ![image-20210703063109107](https://user-images.githubusercontent.com/60495897/124346071-bc831d80-dc17-11eb-8cad-bcbd6ac4f05d.png)
 
