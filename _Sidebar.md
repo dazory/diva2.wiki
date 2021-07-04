@@ -9,6 +9,8 @@
 
 
 * **[💻 Server](https://github.com/dazory/diva2/wiki/Server)**
+   * [Data Processing](https://github.com/dazory/diva2/wiki/Server-Data-Processing(Time-Synchronize))
+   * [Data Storing](https://github.com/dazory/diva2/wiki/Server-Data-Storing)
 
 * **📊 Ground Station**
    * [Real-time Visualization](https://github.com/dazory/diva2/wiki/Streaming)
