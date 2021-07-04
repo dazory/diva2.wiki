@@ -50,5 +50,4 @@
 
 
 
-- xxx_delay.csv 파일에 센서별 전송 지연 기록
-- Send Data -> 저장된 주행데이터 서버로 전송
+- xxx_delay.csv 파일에 센서별 전송 지연이 기록된다.
