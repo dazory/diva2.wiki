@@ -2,26 +2,38 @@
 
 💾cam, lidar, gps, imu, can 다섯가지 센서 데이터 모두 csv 파일로 저장된다.
 
+<br/>
+
+# **경로 수정**
+
+[Sensorname]SensingThread.cpp
+
+```cpp
+// <make csv file>
+    string path = " ";
+    fstream dataFile;
+    dataFile.open(path, ios::out);
+```
+
+string path = " "에 csv file이 저장될 위치와 저장하고 싶은 csv file 이름을 적어준다.
+
+<br/>
 
 # **저장 과정**
 
 
 **1. 폴더 생성**
 
-main문에서 
-
-/home/diva2 경로 안에
+main문에서 /home/diva2 경로 안에
 
 DIVA2_DATA/timestamp_0 폴더가 생성되며, 
 
-그 폴더 안에 
+그 폴더 안에 CAM, LiDAR, GPS, IMU, CAN 폴더가 생성된다.
 
-CAM, LiDAR, GPS, IMU, CAN 폴더가 생성된다.
-
-CAM/JPG, LiDAR/PCD 파일도 생성된다.
+CAM/JPG, LiDAR/PCD 파일도 함께 생성된다.
 
 ```cpp
-		time_t system_time;
+    time_t system_time;
     struct tm* systime;
     system_time = time(NULL);
     systime = localtime(&system_time);
@@ -42,11 +54,13 @@ CAM/JPG, LiDAR/PCD 파일도 생성된다.
     cout<<"makedirectory"<<endl;
 ```
 
+<br/>
+
 **2. 각각의 센서 thread에서 데이터 저장**
 
-예시 : GpsSensingThread.cpp
+예시 : [GpsSensingThread.cpp]()
 
-gps, imu, can은 이와 같은 방식으로 저장된다.
+다섯가지 센서 데이터는 이와 같은 방식으로 csv 형식으로 저장된다.
 
 ```cpp
 // <make csv file>
@@ -54,10 +68,11 @@ gps, imu, can은 이와 같은 방식으로 저장된다.
     fstream dataFile;
     dataFile.open(path, ios::out);
 ```
+csv 파일이 생성되고, 그 안에 sensing한 data들이 저장된다.
 
-csv file을 생성한다.
 
-path에 csv file이 저장될 위치를 적어준다.
+
+<br/>
 
 ```cpp
 while (1)
@@ -88,42 +103,26 @@ while (1)
     dataFile.close();
 ```
 
-csv 파일 안에 sensing한 데이터들을 저장한다.
+csv 파일 안에 sensing한 데이터들을 저장한다. lidar와 cam은 csv 파일에는 timestamp만 저장하고, 원본 사진과 pcd 파일은 따로 JPG, PCD 폴더에 저장한다.
 
-lidar와 cam은 원본 사진과 pcd 파일도 함께 저장한다.
+<br/>
 
-**저장 목록**
-
-
-**gps** 
-
-timestamp, latitude, longtitude, horixontaldilutionofprecision
+# **저장 목록**
 
 
-**imu**
-
-timestamp, scaledaccelx, scaledaccely, scaleaccelz
+**gps** - timestamp, latitude, longtitude, horixontaldilutionofprecision
 
 
-**can**
-
-timestamp, handle_angle, turnlight, vehiclespeed, gear
+**imu** - timestamp, scaledaccelx, scaledaccely, scaleaccelz
 
 
-**cam**
-
-timestamp
+**can** - timestamp, handle_angle, turnlight, vehiclespeed, gear
 
 
-**lidar**
-
-timestamp
+**cam** - timestamp
 
 
-cam과 lidar는 
+**lidar** - timestamp
 
-CAM/JPG/CAM_timestamp
 
-LiDAR/PCD/LiDAR_timestamp
-
-로 원본 파일들이 저장된다.
+cam과 lidar는 CAM/JPG/CAM_timestamp, LiDAR/PCD/LiDAR_timestamp로 취득된 원본 파일들이 함께 저장된다.
