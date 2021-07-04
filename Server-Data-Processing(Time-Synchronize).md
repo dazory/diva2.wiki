@@ -110,7 +110,7 @@ delete j;
 
 <br/>
 
-## **코드 실행 후 저장된 json 파일 목록**
+## **코드 실행 후 저장되는 json 파일 목록**
 JSON 폴더 내부에 다음과 같은 이름으로 9개의 json파일이 저장된다.
 
 log.json, sensor.json, frame.json, scene.json, cam_data.json, lidar_data.json, gps_data.json, imu_data.json, can_data.json
