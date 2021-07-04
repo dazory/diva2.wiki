@@ -31,7 +31,9 @@
 
 (3) 위젯별 스레드를 실행. ZeroMQ를 통해 Mobile Platform과 통신하여 Live Streaming
 
-(4) 주행 완료 후 Streaming End <br/><br/>
+(4) 주행 완료 후 Streaming End 
+
+(5) 저장된 주행 데이터 서버로 전송<br/><br/>
 
 
 구동 화면은 다음 그림과 같다. 
