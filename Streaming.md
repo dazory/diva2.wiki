@@ -12,7 +12,7 @@
 
 - send_file.exp & recv_file.exp
 
-  주행데이터 저장된 서버 경로
+  주행데이터 저장된 서버 경로    
 
 - map.html
 
