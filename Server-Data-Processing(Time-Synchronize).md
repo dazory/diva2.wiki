@@ -36,7 +36,8 @@ Server/DIVA2_DATA/YYYYMDD_0
 
 위 경로에 데이터가 저장된 것을 확인한다.
 
-테스트를 위해서 2021년 07월 04일에 취득된 데이터를 사용할 수 있다. 해당 파일은 [DIVA2_DATA](https://drive.google.com/drive/folders/1J4zlefeiaaVNWHYGk82vq4b2gUR0Yrir?usp=sharing)에서 다운로드받을 수 있다. 
+테스트를 위해서 취득된 데이터를 사용할 수 있다. 해당 파일은 [DIVA2_DATA](https://drive.google.com/drive/folders/1J4zlefeiaaVNWHYGk82vq4b2gUR0Yrir?usp=sharing)에서 다운로드받을 수 있다.
+<br/>-> 코드를 실행할 때 실행할 당시의 날짜로 변경해주어야 한다. 
 
 <br/>**2. JSON 폴더 생성**
 
