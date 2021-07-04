@@ -134,7 +134,7 @@ m.unlock();
 
 <br/>
 
-# CMakeLists.txt ([link](https://github.com/dazory/diva2/blob/main/MobilePlatform/Sensing/CMakeLists.txt))
+# CMakeLists.txt [🚀](https://github.com/dazory/diva2/blob/main/MobilePlatform/Sensing/LiDAR_SensingThread.cpp)
 
  **1. PCL & Boost**
 
