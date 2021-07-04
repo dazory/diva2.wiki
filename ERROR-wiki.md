@@ -25,7 +25,9 @@ build시 설치한 protocol buffer와 DIVA2의 protocol buffer의 버전과 다�
 
 `/protobuf/makeproto.sh` 실행
 
+
 <br>
+
 
 ## ‘PlaceholderText’ is not a member of ‘QPalette’
 아래와 같이 .ui파일에서 직접 PlaceholderText가 들어간 부분을 모두 지워주어야 한다.
@@ -43,4 +45,22 @@ build시 설치한 protocol buffer와 DIVA2의 protocol buffer의 버전과 다�
 이때 다음 코드는 삭제하지 않아도 된다.
 ```
 &lt;colorrole role=&quot;PlaceholderText&quot;&gt;
+```
+
+<br>
+
+
+## ‘CV_CAP_PROP_FPS’ was not declared in this scope
+
+``` bash
+/home/diva2/diva2/MobilePlatform/Sensing/CamSensingThread.cpp:46:14: error: ‘CV_CAP_PROP_FPS’ was not declared in this scope
+     cap->set(CV_CAP_PROP_FPS, 15);
+```
+
+`diva2/MobilePlatform/Sensing/CamSensingThread.h` 파일에 다음과 같이 `CV_CAP_PROP_FPS`를 선언해준다.
+
+``` cpp
+enum {
+  CV_CAP_PROP_FPS =5,
+};
 ```
