@@ -10,9 +10,16 @@
 │  │                 └─ diva_algorithm 
 │  ├─ GroundStation
 │  │      ├─ AlgorithmTesting
+│  │      │         ├─ lane_detection_algorithm
+│  │      │         └─ obj_detection
+│  │      │             └─ darknet
 │  │      └─ AlgorithmTesting_GUI
 ...
 ```
+
+darknet파일은 github에 업로드되지않아 별도로 다운로드받아 디렉토리에 추가해야한다. [여기](https://drive.google.com/drive/folders/14feV9O61JmPKpAC9jkwK1fK8BkWtpDkm?usp=sharing)에서 다운로드받을 수 있다.
+
+
 ### AlgorithmTesting_GUI
 build하기 전에 [diva2/GroundStation/AlgorithmTesting_GUI/ModelRunThread.cpp](https://github.com/dazory/diva2/blob/main/GroundStation/AlgorithmTesting_GUI/ModelRunThread.cpp)에서 다음의 절대경로를 본인의 경로로 수정해주어야 한다.
 ``` cpp
@@ -35,7 +42,7 @@ build에서 `make`를 통해 `build/GroundStation/AlgorithmTesting_GUI/diva_algo
 CAM sensor data에 대해 lane detection과 object detection 알고리즘만을 지원한다.
 
 ### Test
-알고리즘 테스트를 위한 파일은 [여기](https://drive.google.com/drive/folders/1rJZ8cFQlZepMZk7TKzQvpY17fyNh3S2E?usp=sharing)에서 다운로드받을 수 있다.
+lane detection 및 object detection 알고리즘 테스트를 위한 data, config, weights파일과 images 파일은 [algorithm_resources](https://drive.google.com/drive/folders/1rJZ8cFQlZepMZk7TKzQvpY17fyNh3S2E?usp=sharing)에서 다운로드받을 수 있다.
 
 lane detection는 다음과 같은 세팅을 통해 테스트를 실행할 수 있다.
 
