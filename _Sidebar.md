@@ -1,5 +1,5 @@
-[DIVA2 Home](https://github.com/dazory/diva2/wiki)
-* **Mobile Platform**
+# [👾 Welcome to DIVA2 Wiki 👾](https://github.com/dazory/diva2/wiki)
+* **🚘 Mobile Platform**
    * Sensing
       * [GPS, IMU, CAM](https://github.com/dazory/diva2/wiki/Mobile-Platform-Sensing-GPS-IMU-CAM)
       * [LiDAR](https://github.com/dazory/diva2/wiki/Mobile-Platform-Sensing-LiDAR)
@@ -8,12 +8,12 @@
    * [Communication with Ground Station](https://github.com/dazory/diva2/wiki/Mobile-Platform-%E2%86%94-Ground-Station)
 
 
-* **[Server](https://github.com/dazory/diva2/wiki/Server)**
+* **[💻 Server](https://github.com/dazory/diva2/wiki/Server)**
 
-* **Ground Station**
+* **📊 Ground Station**
    * [Real-time Visualization](https://github.com/dazory/diva2/wiki/Streaming)
    * Playback
    * [Algorithm Test](https://github.com/dazory/diva2/wiki/Ground-Station-Algorithm-Test)
 
 
-* **Error Wiki**
+* **😣 Error Wiki**
