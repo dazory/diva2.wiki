@@ -115,10 +115,10 @@ csv 파일 안에 sensing한 데이터들을 저장한다. lidar와 cam은 csv �
 **gps** - timestamp, latitude(위도), longitude(경도), horixontaldilutionofprecision(수평위치오차)
 
 
-**imu** - timestamp, scaledaccelx, scaledaccely, scaleaccelz
+**imu** - timestamp, scaledaccelx(x축 acceleration), scaledaccely(y축 acceleration), scaleaccelz(z축 acceleration)
 
 
-**can** - timestamp, handle_angle(핸들 각도), turnlight(깜빡이), vehiclespeed(속도), gear(기어)
+**can** - timestamp, handle_angle(핸들 각도), turnlight(방향 지시등), vehiclespeed(회전속도계), gear(기어 모드)
 
 
 **cam** - timestamp
