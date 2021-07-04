@@ -170,6 +170,13 @@ database의 연결을 해제시켜준다.
 
 <br/>
 
+## **코드 실행 후 생성되는 table 목록**
+데이터베이스에 8개의 table이 새로 생성되고, table 안에 데이터들이 저장된다.
+
+log, frame, scene, gps_data, imu_data, cam_data, lidar_data, can_data
+
+<br/>
+
 ## **데이터 저장 확인**
 
 PostgreSQL에 접속하여 간단한 명령어와 쿼리문으로 데이터가 저장된 것을 확인할 수 있다.
