@@ -14,7 +14,7 @@
 
 * **📊 Ground Station**
    * [Real-time Visualization](https://github.com/dazory/diva2/wiki/Streaming)
-   * Playback (https://github.com/dazory/diva2/wiki/Playback)
+   * [Playback](https://github.com/dazory/diva2/wiki/Playback)
    * [Algorithm Test](https://github.com/dazory/diva2/wiki/Ground-Station-Algorithm-Test)
 
 
