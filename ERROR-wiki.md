@@ -22,7 +22,7 @@ build시 설치한 protocol buffer와 DIVA2의 protocol buffer의 버전과 다�
 
 **해결방법**
 
-sensors.pb.h에서 직접 버전을 수정하는 것으로는 에러를 해결할 수 없다. `sensors.proto`를 실행시켜 `sensors.pb.h`를 업데이트 한다.<br/>
+`sensors.pb.h`에서 직접 버전을 수정하는 것으로는 에러를 해결할 수 없다. `sensors.proto`를 실행시켜 `sensors.pb.h`를 업데이트 한다.<br/>
 
 ```
 cd /diva2/protobuf
