@@ -25,12 +25,25 @@ string path = " "에 csv file이 저장될 위치와 저장하고 싶은 csv fil
 **1. 폴더 생성**
 
 [MobilePlatform/Sensing/main.cpp](https://github.com/dazory/diva2/blob/main/MobilePlatform/Sensing/main.cpp)
+```
+├─ diva2
+│  ├─ DIVA2_DATA
+│  │      └─ YYYYMDD_0
+│  │            ├─ GPS
+│  │            ├─ IMU
+│  │            ├─ CAN
+│  │            ├─ CAM
+│  │            │   └─ JPG
+│  │            └─ LiDAR
+│  │                └─ PCD
+
+```
 
 main문에서 /home/diva2 경로 안에
 
-DIVA2_DATA/YYYYMDD_0 폴더가 생성되며, 
+위와 같이 DIVA2_DATA/YYYYMDD_0 폴더가 생성되며, 
 
-그 폴더 안에 CAM, LiDAR, GPS, IMU, CAN 폴더가 생성된다.
+그 폴더 안에 GPS, IMU, CAN, CAM, LiDAR 폴더가 생성된다.
 
 CAM/JPG, LiDAR/PCD 폴더도 함께 생성된다.
 
