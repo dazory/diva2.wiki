@@ -96,8 +96,8 @@ int main(int argc, char *argv[]){
 **1. DB connect & create table**
 
 ```cpp
-connection C("dbname = diva2db user = diva2 password = 1234 \
-      hostaddr = 127.0.0.1 port = 5432");
+connection C("dbname = 데이터베이스명 user = 데이터베이스 사용자명 password =  비밀번호 \
+hostaddr = host 주소 port = 포트번호");
 ```
 
 저장하고 싶은 Database에 연결한다.
