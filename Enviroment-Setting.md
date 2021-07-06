@@ -190,14 +190,14 @@
  9.`ZeroMQ`
 
 
-    - 설치하기 전에 필요한 모든 패키지를 설치
+- 설치하기 전에 필요한 모든 패키지를 설치
 
     ```python
     $ sudo apt-get install libtool pkg-config build-essential autoconf automake 
     $ sudo apt-get install libzmq3-dev
     ```
 
-    - libsodium 설치
+- libsodium 설치
 
     아래 들어가서 **libsodium-1.0.17.tar.gz** 다운로드 [[참고](https://doc.libsodium.org/installation)]
 
@@ -212,7 +212,7 @@
     make && make check
     sudo make install
     ```
-
+- ZeroMQ 설치
     아래 들어가서 clone → 압축풀기
 
     [https://github.com/zeromq/zeromq4-1/blob/master/](https://github.com/zeromq/zeromq4-1/blob/master/INSTALL)
@@ -225,6 +225,7 @@
     make check
     make install
     ```
+<br/>
 
     에러뜨면 (recipe for target 'install-recursive' failed) 아래 실행
 
@@ -254,7 +255,7 @@
     sudo ldconfig
     ```
 
-    그외)
+그외)
 
     **sudo apt-get install libglfw3-dev**
 
@@ -264,15 +265,23 @@
 
     **sudo apt-get install libjsoncpp-dev**
 
-    `postgresql 설치`
+<br/>
+
+`postgresql 설치`
 
     **sudo apt-get install postgresql postgresql-contrib**
 
-    `libpqxx 설치`
+<br/>
+
+`libpqxx 설치`
 
     **sudo apt-get -y install libpqxx-dev**
 
-참고 : [https://kkastory.tistory.com/](https://kkastory.tistory.com/)
+<br/>
+
+### 참고
+
+[https://kkastory.tistory.com/](https://kkastory.tistory.com/)
 
 [https://download.qt.io/archive/qt/5.12/5.12.5/](https://download.qt.io/archive/qt/5.12/5.12.5/)
 
