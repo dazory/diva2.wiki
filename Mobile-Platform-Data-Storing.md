@@ -60,7 +60,7 @@ CAM/JPG, LiDAR/PCD 폴더도 함께 생성된다.
 
 **2. 각각의 센서 thread에서 데이터 저장**
 
-예시 : [GpsSensingThread.cpp]()
+예시 : [GpsSensingThread.cpp](https://github.com/dazory/diva2/blob/main/MobilePlatform/Sensing/GpsSensingThread.cpp)
 
 다섯가지 센서 데이터는 이와 같은 방식으로 csv 형식으로 저장된다.
 
