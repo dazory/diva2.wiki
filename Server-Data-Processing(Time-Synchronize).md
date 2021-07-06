@@ -56,6 +56,21 @@ const char *c = command.c_str();
 system(c);
 ```
 
+```
+├─ Server
+│  ├─ DIVA2_DATA
+│  │      └─ YYYYMDD_0
+│  │            ├─ GPS
+│  │            ├─ IMU
+│  │            ├─ CAN
+│  │            ├─ CAM
+│  │            │   └─ JPG
+│  │            ├─ LiDAR
+│  │            │    └─ PCD
+│  │            └─ JSON
+
+```
+
 Server/DIVA2_DATA/YYYYMDD_0에 Json 폴더가 새로 생성된다.
 
 <br/>**3. MakeJsonThread 동작**
