@@ -126,5 +126,5 @@ csv 파일 안에 sensing한 데이터들을 저장한다. lidar와 cam은 csv �
 
 **lidar** - timestamp
 
-cam과 lidar는 취득된 원본 파일들이 함께 저장된다.
+cam과 lidar는 취득된 원본 파일들이 함께 저장된다.<br/>
 cam은 DIVA2_DATA/YYYYMDD_0/CAM/JPG 폴더 안에 CAM_timestamp.jpg 파일명으로, lidar는 DIVA2_DATA/YYYYMDD_0/LiDAR/PCD 폴더 안에 LiDAR_timestamp.pcd 파일명으로 저장된다.
