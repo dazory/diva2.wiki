@@ -17,7 +17,7 @@
 ```shell
 #recv_file.exp
 
-rsync -avzhP cvlab2@165.246.39.124:~/DIVA2/diva2-server/DIVA2data/<선택한 날짜> .
+rsync -avzhP <user id>@<ip>:~/DIVA2/diva2-server/DIVA2data/<선택한 날짜> .
 ```
 
 (6) 선택된 날짜에 해당하는 Scene을 출력
