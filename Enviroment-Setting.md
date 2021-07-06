@@ -186,10 +186,9 @@
 
     [CMake추가 방법](https://stackoverflow.com/questions/6646405/how-do-you-add-boost-libraries-in-cmakelists-txt)이 안돼서 [이걸](https://github.com/project-z/mutton/blob/964f88114d119ff4e3658a94708f47104dbc8c2b/CMakeLists.txt)로 하는게 좋을듯
 
-
 <br/>
- 9.`ZeroMQ`
 
+9. `zeroMQ`
 
 - 설치하기 전에 필요한 모든 패키지를 설치
 
@@ -213,6 +212,8 @@
     make && make check
     sudo make install
     ```
+<br/>
+
 - ZeroMQ 설치
 
    아래 들어가서 clone → 압축풀기
@@ -227,7 +228,7 @@
     make check
     make install
     ```
-<br/>
+
 
    에러뜨면 (recipe for target 'install-recursive' failed) 아래 실행
 
@@ -239,6 +240,7 @@
     make
     sudo make install
     ```
+
 
 <br/>
 
@@ -259,13 +261,10 @@
 
 그외)
 
-    **sudo apt-get install libglfw3-dev**
-
-    **sudo apt-get install libglew-devc**
-
-    **sudo apt-get install libqt5x11extras5-dev**
-
-    **sudo apt-get install libjsoncpp-dev**
+   **sudo apt-get install libglfw3-dev**
+   **sudo apt-get install libglew-devc**
+   **sudo apt-get install libqt5x11extras5-dev**
+   **sudo apt-get install libjsoncpp-dev**
 
 <br/>
 
