@@ -118,7 +118,7 @@ while (1)
     dataFile.close();
 ```
 
-csv 파일 안에 sensing한 데이터들을 저장한다. lidar와 cam은 csv 파일에는 timestamp만 저장하고, 원본 사진과 pcd 파일은 따로 JPG, PCD 폴더에 저장한다.
+csv 파일 안에 sensing한 데이터들을 저장한다. lidar와 cam은 csv 파일에는 timestamp만 저장하고, 원본 사진과 pcd 파일은 따로 JPG, PCD 폴더 안에 저장한다.
 
 <br/>
 
@@ -139,5 +139,5 @@ csv 파일 안에 sensing한 데이터들을 저장한다. lidar와 cam은 csv �
 
 **lidar** - timestamp
 
-cam과 lidar는 취득된 원본 파일들이 함께 저장된다.<br/>
+cam과 lidar는 취득한 원본 파일들이 함께 저장된다.<br/>
 cam은 DIVA2_DATA/YYYYMDD_0/CAM/JPG 폴더 안에 CAM_timestamp.jpg 파일명으로, lidar는 DIVA2_DATA/YYYYMDD_0/LiDAR/PCD 폴더 안에 LiDAR_timestamp.pcd 파일명으로 저장된다.
