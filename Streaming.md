@@ -41,7 +41,7 @@
 ```shell
 #send_file.exp
 
-rsync -avzhP <주행데이터 폴더> cvlab2@165.246.39.124:~/DIVA2/diva2-server/DIVA2data/
+rsync -avzhP <주행데이터 폴더> <user id>@<ip>:~/DIVA2/diva2-server/DIVA2data/
 ```
 
 <br/><br/>
