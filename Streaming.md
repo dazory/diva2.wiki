@@ -10,7 +10,7 @@
 
   void start_algorithm() : 알고리즘 테스트 파일 경로
   
-  color.jpeg, diva_logo.jpg, leftarrowbefore.png, rightarrowbefore.png, leftarrow.png, rightarrow.png 파일 경로
+
   
 
 - `send_file.exp & recv_file.exp`
