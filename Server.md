@@ -19,6 +19,7 @@ CMakeLists.txt 수정
 # add_subdirectory(GroundStation/Playback)
 # add_subdirectory(GroundStation/AlgorithmTesting)
 # add_subdirectory(GroundStation/AlgorithmTesting_GUI)
+# add_subdirectory(GroundStation/Visualization)
 add_subdirectory(Server/TimeSynchronization)
 add_subdirectory(Server/DBStoring)
 # add_subdirectory(test)
