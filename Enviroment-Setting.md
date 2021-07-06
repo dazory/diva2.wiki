@@ -242,9 +242,11 @@
     ```
 
 
+
 <br/>
 
-10.  `protobuf`
+10. `protobuf`
+
 
     ```jsx
     sudo apt-get install autoconf automake libtool curl make g++ unzip -y
@@ -259,24 +261,29 @@
     sudo ldconfig
     ```
 
-그외)
+<br/>
 
-   **sudo apt-get install libglfw3-dev**
-   **sudo apt-get install libglew-devc**
-   **sudo apt-get install libqt5x11extras5-dev**
-   **sudo apt-get install libjsoncpp-dev**
+**그외)**
+
+   sudo apt-get install libglfw3-dev
+
+   sudo apt-get install libglew-devc
+
+   sudo apt-get install libqt5x11extras5-dev
+
+   sudo apt-get install libjsoncpp-dev
 
 <br/>
 
 `postgresql 설치`
 
-    **sudo apt-get install postgresql postgresql-contrib**
+    sudo apt-get install postgresql postgresql-contrib
 
 <br/>
 
 `libpqxx 설치`
 
-    **sudo apt-get -y install libpqxx-dev**
+    sudo apt-get -y install libpqxx-dev
 
 <br/>
 
