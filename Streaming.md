@@ -17,7 +17,7 @@
 
   주행데이터 저장된 서버 경로    
 
-- `map.html`
+- `map.html`, `marker.png`  
 
   /var/lib/tomcat/webapps/ROOT 에 복사
 
