@@ -167,9 +167,11 @@
     $ sudo apt-get install tomcat8
     ```
 
-    var/lib/tomcat8/webapps/ROOT에
+    <br/>
+   var/lib/tomcat8/webapps/ROOT에
 
-    `marker.png`, `map_display.html`옮겨야함
+   `marker.png`, `map_display.html`옮겨야함
+
 
     ```python
     $ sudo mv marker.png /var/lib/tomcat8/webapps/ROOT 
@@ -186,7 +188,6 @@
 
 
 <br/>
-
  9.`ZeroMQ`
 
 
@@ -213,11 +214,12 @@
     sudo make install
     ```
 - ZeroMQ 설치
-    아래 들어가서 clone → 압축풀기
+
+   아래 들어가서 clone → 압축풀기
 
     [https://github.com/zeromq/zeromq4-1/blob/master/](https://github.com/zeromq/zeromq4-1/blob/master/INSTALL)
 
-    ```jsx
+    ```python
     cd ~/zeromq4-1-master
     ./autogen.sh
     ./configure
@@ -227,9 +229,9 @@
     ```
 <br/>
 
-    에러뜨면 (recipe for target 'install-recursive' failed) 아래 실행
+   에러뜨면 (recipe for target 'install-recursive' failed) 아래 실행
 
-    ```jsx
+    ```python
     make clean
     git pull
     ./autogen.sh
