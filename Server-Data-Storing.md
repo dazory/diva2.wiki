@@ -35,6 +35,8 @@ json parsing 하기 위해, json 파일들이 저장되어 있는 위치를 수�
 
 💾**데이터 저장**
 
+[DBStoring/main.cpp](https://github.com/dazory/diva2/blob/main/Server/DBStoring/main.cpp)
+
 main문에서 각각의 thread가 돌면서 json에 저장되어 있던 데이터들이 PostgreSQL DB에 저장된다.
 
 ```cpp
