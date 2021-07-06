@@ -50,7 +50,7 @@ Mobile Platform에서 server로 전송한 데이터는 Server/DIVA2_DATA 폴더 
 
 ```cpp
 // make JSON folder
-string command = "mkdir -p /home/cvlab2/DIVA2/diva2/Server/DIVA2_DATA/"+timestamp+"_0/JSON";
+string command = "mkdir -p json 폴더가 만들어질 위치";
     
 const char *c = command.c_str();
 system(c);
