@@ -115,7 +115,7 @@ delete j;
 <br/>
 
 ## **데이터 가공 과정**
-① gps의 timestamp 기준으로 시간동기화
+① GPS의 timestamp 기준으로 시간동기화
 
 ② 시간동기화 한 데이터를 frame으로 묶고, 토큰 값을 부여하여 연결
 
@@ -126,6 +126,6 @@ delete j;
 <br/>
 
 ## **코드 실행 후 저장되는 json 파일 목록**
-JSON 폴더 내부에 다음과 같은 이름으로 9개의 json파일이 저장된다.
+JSON 폴더 내부에 다음과 같은 이름으로 9개의 json파일들이 저장된다.
 
 log.json, sensor.json, frame.json, scene.json, cam_data.json, lidar_data.json, gps_data.json, imu_data.json, can_data.json
