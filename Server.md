@@ -7,7 +7,7 @@
 - (Data Storing)가공된 데이터를 DB에 저장
 <br/>
 
-### **Server 코드만 build하고 싶을 경우**
+### **Server 코드만 build 하고 싶을 경우**
 
 CMakeLists.txt 수정
 
