@@ -124,7 +124,7 @@ W.commit();
 
 **2. json file parsing**
 
-Server/DIVA2_DATA/YYYYMDD_0/JSON 폴더에 있는 json 파일들을 parsing한다.
+Server/DIVA2_DATA/YYYYMDD_0/JSON 폴더 안에 있는 json 파일들을 parsing한다.
 
 <br/>
 
