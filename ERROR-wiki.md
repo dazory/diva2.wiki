@@ -30,15 +30,6 @@ protoc --cpp_out=./ sensors.proto
 protoc --proto_path=./ --python_out=./ sensors.proto
 ```
 
-또는 다음의 방법을 시도하면 `sensors.pb.cc`로 부터 새로운 `sensors.pb.h`가 자동으로 생성된다.
-<br>
-
-`/protobuf/sensors.pb.h` 삭제
-
-`chmod +x makeproto.sh`
-
-`/protobuf/makeproto.sh` 실행
-
 
 
 <br>
