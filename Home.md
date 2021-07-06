@@ -11,4 +11,3 @@
    ```
 
 
-## Ground Station 실행하기
