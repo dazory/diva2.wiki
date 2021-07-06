@@ -24,13 +24,12 @@ add_subdirectory(Server/DBStoring)
 # add_subdirectory(test)
 # add_subdirectory(test/can_dbcparser)
 ```
-위와 같이 CMakeLists.txt에서 Server와 관련된 것을 제외한 나머지 것들을 모두 주석처리 한 후, 코드를 실행시켜준다
-
+위와 같이 CMakeLists.txt에서 Server와 관련된 것을 제외한 나머지 것들을 모두 주석처리 한 후, cmake .. 을 해준다.
 
 <br/>
 
 ✔**코드가 실행이 안될 경우 확인 사항**
 
-취득된 데이터 폴더 이름이 코드를 실행하는 당시의 날짜(현재 날짜)와 같은지 확인한다.
+취득된 데이터 날짜 폴더 이름이 코드를 실행하는 당시의 날짜(현재 날짜)와 같은지 확인한다.
 
 → 현재 날짜로 timestamp가 찍힌 폴더를 시간동기화, DB에 저장하도록 하였기에 현재 날짜로 폴더 이름이 되어 있는지 확인해준다. 과거에 취득된 데이터라면 폴더 이름을 현재 날짜로 수정해준다.
