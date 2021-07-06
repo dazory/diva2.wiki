@@ -10,7 +10,7 @@
 
 ```cpp
 // <make csv file>
-string path = " ";
+string path = "csv file이 저장될 위치와 저장하고 싶은 csv file 이름";
 fstream dataFile;
 dataFile.open(path, ios::out);
 ```
@@ -79,11 +79,11 @@ CAM/JPG, LiDAR/PCD 폴더도 함께 생성된다.
 
 ```cpp
 // <make csv file>
-    string path = "/home/diva2/DIVA2_DATA/"+timestamp+"_0/GPS/i30_GPS_" + ts.getMilliTime() + ".csv";
+    string path = "csv file이 저장될 위치와 저장하고 싶은 csv file 이름";
     fstream dataFile;
     dataFile.open(path, ios::out);
 ```
-위와 같은 파일명으로 csv 파일이 생성된다.
+정해준 파일명으로 csv 파일이 생성된다.
 
 
 
