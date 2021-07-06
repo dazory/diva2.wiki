@@ -10,3 +10,5 @@
    protoc --proto_path=./ --python_out=./ sensors.proto
    ```
 
+
+## Ground Station 실행하기
