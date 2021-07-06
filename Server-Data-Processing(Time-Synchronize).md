@@ -90,7 +90,7 @@ MakeJsonThread가 돌면서 데이터들이 시간동기화 되고, 토큰값으
 [TimeSynchronization/makejsonThread.cpp](https://github.com/dazory/diva2/blob/main/Server/TimeSynchronization/makejsonThread.cpp)
 ```cpp
 //make log, frame, scene, lidar, cam, gps, imu, can json
-MakeJson* j = new MakeJson("/home/cvlab2/DIVA2/diva2/Server/DIVA2_DATA/"+timestamp+"_0");
+MakeJson* j = new MakeJson("json 파일들이 저장될 위치");
 j->Sensor(5);
     
 j->Log(0);
