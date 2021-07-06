@@ -20,3 +20,4 @@
 
 
 * **[😣 Error Wiki](https://github.com/dazory/diva2/wiki/ERROR-wiki)**
+* **[Environment-Setting](https://github.com/dazory/diva2/wiki/Enviroment-Setting)**
