@@ -89,7 +89,7 @@ int main(int argc, char *argv[]){
 
 예시 : [CamStoringThread.cpp](https://github.com/dazory/diva2/blob/main/Server/DBStoring/CamStoringThread.cpp)
 
-나머지 Thread도 같은 방식으로 코드가 구성되어 있다.
+나머지 Thread들도 같은 방식으로 코드가 구성되어 있다.
 
 <br/>
 
