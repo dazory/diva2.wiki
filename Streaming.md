@@ -2,23 +2,27 @@
 
 ### 경로 수정
 
-- mainwindow.cpp
+- `mainwindow.cpp`
 
   void sensing_start() : 센싱 실행파일 경로
 
   bool setting_DB() : postgreSQL 연결 관련 	
 
   void start_algorithm() : 알고리즘 테스트 파일 경로
+  
+  color.jpeg, diva_logo.jpg, leftarrowbefore.png, rightarrowbefore.png, leftarrow.png, rightarrow.png 파일 경로
+  
 
-- send_file.exp & recv_file.exp
+- `send_file.exp & recv_file.exp`
 
   주행데이터 저장된 서버 경로    
 
-- map.html
+- `map.html`
 
   /var/lib/tomcat/webapps/ROOT 에 복사
 
   
+<br/>
 
 ### Streaming
 
