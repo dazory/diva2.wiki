@@ -28,7 +28,7 @@ string path = " "에 csv file이 저장될 위치와 저장하고 싶은 csv fil
 
 main문에서 /home/diva2 경로 안에
 
-DIVA2_DATA/timestamp_0 폴더가 생성되며, 
+DIVA2_DATA/YYYYMDD_0 폴더가 생성되며, 
 
 그 폴더 안에 CAM, LiDAR, GPS, IMU, CAN 폴더가 생성된다.
 
@@ -126,5 +126,5 @@ csv 파일 안에 sensing한 데이터들을 저장한다. lidar와 cam은 csv �
 
 **lidar** - timestamp
 
-
-cam과 lidar는 CAM/JPG/CAM_timestamp, LiDAR/PCD/LiDAR_timestamp로 취득된 원본 파일들이 함께 저장된다.
+cam과 lidar는 취득된 원본 파일들이 함께 저장된다.
+cam은 DIVA2_DATA/YYYYMDD_0/CAM/JPG 폴더 안에 CAM_timestamp.jpg 파일명으로, lidar는 DIVA2_DATA/YYYYMDD_0/LiDAR/PCD 폴더 안에 LiDAR_timestamp.pcd 파일명으로 저장된다.
