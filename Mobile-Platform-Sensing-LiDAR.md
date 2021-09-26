@@ -105,7 +105,7 @@ thread sensingthread_LiDAR(mLiDARSensingThread.run, &socket, ref(m), 0.1f); //0.
 
  
 
-**7. Parsing to Protocol Buffer and Serialize**
+**7. Parsing to Protocol Buffer and Serialization**
 
 ```cpp
 // [Parsing to Proto]
